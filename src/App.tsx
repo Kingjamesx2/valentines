@@ -1,17 +1,22 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
+import ValentinePage from './pages/Valentine'
+import ValentineYesPage from './pages/ValentineYes'
 import './App.css'
-import Login from './pages/Login'
-import {HomePage} from './pages/HomePage/HomePage'
 
 function App() {
-
   return (
-    <>
-      <HomePage/>
-      {/* <Login/> */}
-    </>
+    <Router>
+      <Routes>
+        {/* Default Valentine page */}
+        <Route path="/" element={<ValentinePage />} />
+
+        {/* The "Yes" page */}
+        <Route path="/yes" element={<ValentineYesPage />} />
+
+        {/* Optional: catch-all redirect */}
+        <Route path="*" element={<ValentinePage />} />
+      </Routes>
+    </Router>
   )
 }
 

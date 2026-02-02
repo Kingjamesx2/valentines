@@ -3,5 +3,14 @@
   margin: 0;
   padding: 0;
   text-align: center;
+  background-color:#ffffff ;
 }
+/* <uniquifier>: Use a unique and descriptive class name */
+/* <weight>: Use a value from 200 to 1000 */
 
+.font_one {
+  font-family: "Nunito", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
